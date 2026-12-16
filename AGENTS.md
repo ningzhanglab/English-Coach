@@ -2,7 +2,7 @@
 
 These instructions apply to agents maintaining English Coach. Read this file before editing. Keep CLAUDE.md and the Copilot instructions as pointers.
 
-[SKILL.md](english-coach/SKILL.md) owns coaching behavior. The README chat block includes a short independent fallback for readers without GitHub access. Keep it consistent with the core behavior and check both paths against [the scenarios](checks.md). Keep personal messages and learning history out of the repository.
+[SKILL.md](english-coach/SKILL.md) owns coaching behavior. The README includes a separate standalone prompt for readers without GitHub access. Keep it consistent with the core behavior and check both paths against [the scenarios](checks.md). Keep personal messages and learning history out of the repository.
 
 ## Priorities
 
