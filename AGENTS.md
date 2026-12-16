@@ -1,6 +1,8 @@
 # Agent instructions
 
-These instructions apply to AI agents maintaining **this repository**. When this starter is copied into a new project, review and tailor them to that project's scope, tools, data, and risks before making substantive changes. Agent tools differ: if this file is not already in your context, read it at the start of work. `CLAUDE.md` and `.github/copilot-instructions.md` only point here; put agent rules in this file, not in those pointers, so they cannot drift apart.
+These instructions apply to agents maintaining English Coach. Read this file before editing. Keep CLAUDE.md and the Copilot instructions as pointers.
+
+[SKILL.md](english-coach/SKILL.md) owns coaching behavior. The README chat block includes a short independent fallback for readers without GitHub access. Keep it consistent with the core behavior and check both paths against [the scenarios](checks.md). Keep personal messages and learning history out of the repository.
 
 ## Priorities
 
