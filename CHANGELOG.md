@@ -14,6 +14,10 @@ Only a maintainer decides when to make a release; until then, entries stay under
 
 ## Unreleased
 
+### Changed
+
+- Coaching now treats standalone questions and commands as learning examples. Ask why a form works for a grammar breakdown or a comparison. The short GitHub starter and standalone prompt are separate.
+
 ### Added
 
-- English Coach for English expression, interpretation, writing feedback and practice, with a GitHub chat starter and a built-in fallback for chats without link access.
+- English Coach for English expression, interpretation, writing feedback and practice, with a GitHub chat starter and a standalone prompt for chats without link access.
